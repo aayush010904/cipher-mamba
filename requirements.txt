@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.3
+scipy>=1.11
+torch>=2.6
+opencv-python-headless>=4.8
+tqdm>=4.66
+# Full CUDA notebook runs also install these pinned Kaggle-compatible packages in the notebook:
+# causal-conv1d==1.5.0.post8
+# mamba-ssm==2.2.4
+# transformers==4.57.1
